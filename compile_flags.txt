@@ -1,0 +1,8 @@
+-std=c89
+-Wall
+-Wextra
+-pedantic
+-Isrc
+-I/run/host/usr/include/SDL
+-D_GNU_SOURCE=1
+-D_REENTRANT
