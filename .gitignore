@@ -1,0 +1,11 @@
+build/
+bin/
+*.o
+*.a
+*.exe
+/lbox
+/lbox-dev
+/lbox-release
+/lbox-pkg
+/lbox.exe
+/lbox-dev.exe

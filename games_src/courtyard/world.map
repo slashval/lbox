@@ -1,0 +1,48 @@
+tex stone stone:128:#827c72
+tex wood wood:128:#8d5f38
+tex brick brick:128
+tex grass checker:128:#4e5c45:#3e4b36
+tex water water:128:#226699 water
+
+sky #1f4886 #96b9de 0.45 0.82 0.35
+fog #6b8eb6 12.0 54.0
+ambient #465060
+
+box 0.0 -0.6 0.0 26.0 0.0 26.0 grass 0.5 0.5
+box 0.0 0.0 0.0 26.0 5.5 0.9 stone 0.5 0.5
+box 0.0 0.0 25.1 26.0 5.5 26.0 stone 0.5 0.5
+box 0.0 0.0 0.9 0.9 5.5 25.1 stone 0.5 0.5
+box 25.1 0.0 0.9 26.0 5.5 25.1 stone 0.5 0.5
+
+box 8.5 0.01 8.5 17.5 0.10 17.5 water 0.35 0.35
+
+box 0.9 2.2 18.0 25.1 2.6 25.1 stone 0.5 0.5
+box 10.5 2.4 7.5 15.5 2.8 18.0 wood 0.5 0.5
+box 8.5 2.6 4.0 17.5 2.9 7.5 stone 0.5 0.5
+
+stairs 2.5 0.0 10.0 6.0 2.6 18.0 8 +z stone
+ramp 20.0 0.0 10.0 23.5 2.6 18.0 +z wood 0.5 0.5
+
+pillar 9.0 0.0 4.5 0.75 5.5 8 brick
+pillar 17.0 0.0 4.5 0.75 5.5 8 brick
+pillar 9.0 0.0 21.0 0.85 5.8 8 stone
+pillar 17.0 0.0 21.0 0.85 5.8 8 stone
+
+light 13.0 4.5 13.0 1.0 0.95 0.85 20.0 0.9 0
+light 13.0 4.0 21.5 1.0 0.72 0.35 10.0 0.9 1
+
+spawn 4.5 0.0 4.0 25.0
+tvar health 100
+tvar ammo 32
+tvar score 0
+entity crystal 4.2 2.6 21.0
+entity crystal 21.8 2.6 21.0
+entity crystal 13.0 2.9 5.8
+entity goal 13.0 2.8 13.0
+entity jumppad 13.0 0.1 20.0 0.0 11.2 -6.0 0.85
+entity teleporter 22.0 2.6 22.0 4.0 2.6 22.0 0.75
+entity pickup 6.0 0.0 6.5 ammo 10 8.0
+entity npc 12.5 2.8 10.5 13.5 2.8 15.5 50 2.0
+phys_box 6.5 0.42 4.5 0.40 0.40 0.40 7.0 wood #d4a472
+phys_box 6.5 1.24 4.5 0.40 0.40 0.40 7.0 wood #c08a58
+phys_sphere 10.0 0.50 5.5 0.45 8.0 stone #e0dcd0

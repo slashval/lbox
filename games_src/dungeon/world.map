@@ -1,0 +1,54 @@
+tex brick brick:128
+tex stone stone:128:#78746e
+tex wood wood:128:#825733
+tex floor checker:128:#343840:#242830 metal_gloss
+tex ceil stone:128:#464442
+tex torch tech:128:#664028:#ffaa30 emissive
+
+fog #100e14 4.5 26.0
+ambient #26222c
+
+box 0.0 -0.5 0.0 22.0 0.0 22.0 floor 0.5 0.5
+box 0.0 4.2 0.0 22.0 4.7 22.0 ceil 0.5 0.5
+box 0.0 0.0 0.0 22.0 4.2 0.8 brick 0.5 0.5
+box 0.0 0.0 21.2 22.0 4.2 22.0 brick 0.5 0.5
+box 0.0 0.0 0.8 0.8 4.2 21.2 brick 0.5 0.5
+box 21.2 0.0 0.8 22.0 4.2 21.2 brick 0.5 0.5
+
+box 7.5 0.0 0.8 9.0 4.2 8.0 brick 0.5 0.5
+box 13.0 0.0 7.0 21.2 4.2 8.5 brick 0.5 0.5
+box 4.0 0.0 13.0 11.0 4.2 14.5 stone 0.5 0.5
+
+box 14.5 0.0 14.5 20.5 1.4 20.5 stone 0.5 0.5
+stairs 10.5 0.0 16.0 14.5 1.4 19.0 5 +x wood
+
+box 0.9 1.6 3.5 1.1 2.4 4.0 torch 1.0 1.0
+box 20.9 1.6 3.5 21.1 2.4 4.0 torch 1.0 1.0
+box 0.9 1.6 17.5 1.1 2.4 18.0 torch 1.0 1.0
+
+pillar 4.0 0.0 5.0 0.65 4.2 8 stone
+pillar 18.0 0.0 3.5 0.65 4.2 8 stone
+pillar 17.5 1.4 17.5 0.60 2.8 8 wood
+
+light 2.5 2.5 4.0 1.0 0.62 0.25 11.0 1.25 1
+light 19.5 2.5 4.0 1.0 0.62 0.25 11.0 1.25 1
+light 2.5 2.5 17.5 1.0 0.58 0.22 11.0 1.25 1
+light 11.0 3.4 11.0 0.75 0.80 0.95 14.0 0.85 0
+
+spawn 3.5 0.0 2.5 15.0
+tvar health 100
+tvar ammo 24
+tvar score 0
+tvar keys 0
+entity crystal 18.5 0.0 2.5
+entity crystal 2.5 0.0 18.0
+entity crystal 12.0 0.0 11.0
+entity goal 17.5 1.4 18.5
+entity pickup 18.5 0.0 5.5 keys 1 0.0
+entity pickup 3.5 0.0 10.5 health 35 12.0
+entity hazard 7.0 0.0 17.5 9.8 0.16 20.5 15 0.65
+entity door crypt_gate 14.3 1.4 16.0 14.7 4.2 19.0 0.0 2.8 0.0 2.4 stone keys
+rule keys >= 1 fire crypt_gate
+entity npc 10.5 0.0 10.0 14.0 0.0 10.0 50 2.0
+phys_box 5.2 0.42 8.5 0.40 0.40 0.40 8.0 wood #cc9460
+phys_sphere 6.5 0.45 9.5 0.42 7.5 stone #b8b2a8

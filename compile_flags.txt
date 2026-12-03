@@ -6,3 +6,4 @@
 -I/run/host/usr/include/SDL
 -D_GNU_SOURCE=1
 -D_REENTRANT
+-DLBOX_DEV=1
